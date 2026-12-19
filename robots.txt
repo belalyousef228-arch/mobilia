@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://mobilia-5np.pages.dev/sitemap.xml
